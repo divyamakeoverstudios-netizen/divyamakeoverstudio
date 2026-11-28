@@ -1,98 +1,346 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Salon Services</title>
+
+  <!-- SEO TITLE -->
+  <title>Salon Services in Greater Noida West | Divya Makeover Studio</title>
+
+  <!-- SEO DESCRIPTION -->
+  <meta name="description" content="Looking for professional salon services in Greater Noida West? Visit Divya Makeover Studio for facials, cleanup, waxing, threading and skincare treatments in Noida Extension. Book your appointment today!">
+
+  <meta name="robots" content="index, follow">
+
+  <meta property="og:title" content="Salon Services in Greater Noida West | Divya Makeover Studio">
+  <meta property="og:description" content="Professional facials, cleanup, waxing, threading and skincare services at Divya Makeover Studio, Greater Noida West.">
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       font-family: 'Segoe UI', sans-serif;
-      background: #f9f9f9;
-      color: #333;
+      background: #fff8fb;
+      color: #000;
+      line-height: 1.6;
     }
+
+    /* HEADER */
 
     header {
-      background: linear-gradient(45deg, #ff758c, #ff7eb3);
-      color: white;
+      padding: 20px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
       text-align: center;
-      padding: 30px 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
     }
 
-    nav {
-      background: #ffd1dc;
-      text-align: center;
-      padding: 10px;
-    }
-
-    nav a {
-      margin: 0 15px;
-      text-decoration: none;
-      color: #333;
+    .site-name {
+      color: #e85d75;
+      font-size: 28px;
       font-weight: bold;
     }
 
-    .hero {
-      background: url('saloonservices3.jpg') no-repeat center/cover;
-      height: 700px;
+    nav {
+      margin-top: 12px;
     }
 
-    .section {
-      padding: 25px 15px;
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #e85d75;
+    }
+
+    /* HERO SECTION */
+
+    .hero {
+      min-height: 550px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      overflow: hidden;
+      padding: 30px 15px;
+      background: #000;
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.48);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1000px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      line-height: 1.25;
+      color: #fff;
+      margin: 0 0 18px;
+    }
+
+    .hero p {
+      font-size: 22px;
+      margin: 10px 0 20px;
+    }
+
+    /* SECTION */
+
+    section {
+      padding: 55px 25px;
+      max-width: 1100px;
+      margin: auto;
       text-align: center;
     }
 
-    .section h2 {
-      margin-bottom: 44px;
-      color: #e91e63;
+    section h2 {
+      color: #e85d75;
+      font-size: 34px;
     }
 
-    .services p {
-      font-size: 30px;
-      margin: 6px 0;
+    .intro {
+      font-size: 19px;
+      max-width: 950px;
+      margin: 15px auto;
     }
+
+    /* SERVICES */
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .service-box {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .service-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+    }
+
+    .service-box h3 {
+      color: #e85d75;
+      font-size: 23px;
+    }
+
+    .service-box p {
+      font-size: 17px;
+    }
+
+    /* BUTTON */
+
+    .btn {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 14px 30px;
+      background: #e85d75;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #c83d59;
+    }
+
+    /* FOOTER */
 
     footer {
-      background: #ff758c;
-      color: white;
+      background: #f3f3f3;
       text-align: center;
-      padding: 15px;
-      margin-top: 20px;
+      padding: 25px;
+    }
+
+    /* MOBILE RESPONSIVE */
+
+    @media (max-width: 768px) {
+
+      .hero {
+        min-height: 380px;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+
+      section h2 {
+        font-size: 27px;
+      }
+
+      .intro {
+        font-size: 16px;
+      }
+
+      .site-name {
+        font-size: 23px;
+      }
+
+      section {
+        padding: 40px 15px;
+      }
     }
   </style>
 </head>
+
 <body>
 
+<!-- HEADER -->
+
 <header>
-  <h1>Salon Services</h1>
-  <p>Your Beauty, Our Passion ✨</p>
+  <div class="site-name">DIVYA MAKEOVER STUDIO</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#appointment">Contact</a>
+  </nav>
 </header>
-<nav>
-  <a href="index.html#home">Home</a>
-  <a href="index.html#appointment">Contact</a>
-</nav>
-<section class="hero"></section>
 
-<section class="section">
-  <h2>Our Premium Services</h2>
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+  <img
+    src="hairspa.jpg"
+    alt="Professional Salon and Beauty Services in Greater Noida West"
+    class="hero-image"
+    fetchpriority="high"
+  >
+
+  <div class="hero-content">
+
+    <h1>Professional Salon Services in Greater Noida West</h1>
+
+    <p>
+      Facials | Cleanup | Waxing | Threading | Skincare
+    </p>
+
+    <a href="https://wa.me/919717236523"
+       class="btn"
+       target="_blank"
+       rel="noopener">
+      Book Appointment
+    </a>
+
+  </div>
 </section>
 
-<section id="services" class="section services">
-  <p><strong>HD Makeup:</strong> Flawless and camera-ready finish.</p>
-  <p><strong>Bridal Makeup:</strong> Perfect look for your big day.</p>
-  <p><strong>Hairstyling:</strong> Trendy and elegant styles.</p>
-  <p><strong>Facial & Skincare:</strong> Healthy glowing skin treatments.</p>
-  <p><strong>Manicure & Pedicure:</strong> Complete nail care services.</p>
+<!-- SALON SERVICES -->
+
+<section>
+
+  <h2>Our Beauty & Skincare Services</h2>
+
+  <p class="intro">
+    Welcome to Divya Makeover Studio, your destination for
+    professional salon services in Greater Noida West,
+    Noida Extension. We offer facials, cleanup, waxing,
+    threading and skincare treatments to enhance your
+    natural beauty. Visit us at Supertech Mart,
+    Supertech Eco Village 2.
+  </p>
+
+  <div class="services">
+
+    <div class="service-box">
+      <h3>Facials</h3>
+      <p>
+        Professional facial services for deep cleansing,
+        glowing and healthy-looking skin.
+      </p>
+    </div>
+
+    <div class="service-box">
+      <h3>Cleanup</h3>
+      <p>
+        Refreshing cleanup treatments for clean,
+        fresh and radiant-looking skin.
+      </p>
+    </div>
+
+    <div class="service-box">
+      <h3>Waxing</h3>
+      <p>
+        Professional waxing services for smooth
+        and well-groomed skin.
+      </p>
+    </div>
+
+    <div class="service-box">
+      <h3>Threading</h3>
+      <p>
+        Professional eyebrow shaping and
+        facial threading services.
+      </p>
+    </div>
+
+  </div>
+
+  <a href="https://wa.me/919717236523"
+     class="btn"
+     target="_blank"
+     rel="noopener">
+    Book Appointment on WhatsApp
+  </a>
+
 </section>
 
-<section id="contact" class="section">
-  <h2>Contact Us</h2>
-  <p>Email: divyamakeoverstudios.com</p>
-  <p>Phone: +91 9717236523</p>
-</section>
+<!-- CONTACT -->
 
-<footer>
-  <p>© 2026 Divya Makeover Studios | All Rights Reserved</p>
+<footer id="contact">
+
+  <p>
+    📍 Supertech Mart, Supertech Eco Village-2,
+    Noida Extension
+  </p>
+
+  <p>📞 9717236523 | 8383853904</p>
+
+  <p>🕙 10:00 AM – 9:00 PM</p>
+
+  <p>© 2026 Divya Makeover Studio</p>
+
 </footer>
 
 </body>
